@@ -1,0 +1,25 @@
+﻿# ── .NET / ASP.NET Core ───────────────────────────────────────────────────
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+backend/.vs/
+
+# Secret overrides — chứa ClientSecret, DB password, v.v.
+backend/appsettings.Production.json
+backend/appsettings.*.Local.json
+backend/appsettings.Secrets.json
+
+# ── Next.js / Node ────────────────────────────────────────────────────────
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.*.local
+
+# ── General ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
